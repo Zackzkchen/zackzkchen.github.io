@@ -230,7 +230,7 @@
   /* ----------------------------------------------------------
      6. Project cards: cursor-tracked glow
      ---------------------------------------------------------- */
-  document.querySelectorAll(".project").forEach((card) => {
+  document.querySelectorAll("a.project").forEach((card) => {
     card.addEventListener("pointermove", (e) => {
       const rect = card.getBoundingClientRect();
       card.style.setProperty("--mx", `${e.clientX - rect.left}px`);

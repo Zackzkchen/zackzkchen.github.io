@@ -485,13 +485,14 @@ html[data-theme="light"] .venue--wacv  { background: rgba(192,38,211,.1); color:
    ============================================================ */
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
 .project { padding: 1.7rem 1.8rem; display: flex; flex-direction: column; position: relative; overflow: hidden; }
-.project::after {
+a.project::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 229, 255, 0.08), transparent 60%);
   opacity: 0; transition: opacity 0.35s;
 }
-.project:hover::after { opacity: 1; }
-.project:hover { transform: translateY(-5px); }
+a.project:hover::after { opacity: 1; }
+a.project:hover { transform: translateY(-5px); }
+article.project:hover { border-color: var(--border); box-shadow: none; }
 
 .project__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .project__folder { font-size: 1.6rem; }
@@ -508,8 +509,6 @@ html[data-theme="light"] .venue--wacv  { background: rgba(192,38,211,.1); color:
   font-family: var(--font-mono); font-size: 0.68rem; color: var(--cyan);
   padding: 0.2rem 0.6rem; border: 1px solid var(--border); border-radius: 6px;
 }
-
-.projects__more { text-align: center; margin-top: 2.2rem; }
 
 /* ============================================================
    CONTACT
